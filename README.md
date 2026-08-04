@@ -70,3 +70,7 @@ python -m unittest -v
 - 测试结果是否通过
 
 点击输入框右下角的向上箭头，就会正式创建一个 Codex 任务。
+
+## Codex 使用教程
+
+[查看 Codex 与 GitHub 完整工作流程](docs/CODEX_WORKFLOW.md)
